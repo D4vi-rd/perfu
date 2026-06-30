@@ -16,3 +16,37 @@
     --ff-m: "Montserrat", sans-serif;
     -ff-f: "Fraunces", serif;
 } 
+
+
+body {
+    width: 100%;
+    max-width: 90rem;
+    height: 100vh;
+    background: var(--Cream);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    display: flex;
+    width: 90%;
+    max-width: 600px;
+    background: var(--White);
+    margin-block: 200px;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.primary {
+
+    width: 100%;
+    max-width: 18.75rem;
+    
+    img {
+        width: 100%;
+        display: block;
+        object-fit: cover;
+    }
+}
+
