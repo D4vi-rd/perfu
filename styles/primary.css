@@ -5,7 +5,7 @@
 }
 
 :root {
-    --grenn-500: hsl(158, 36%, 37);
+    --grenn-500: hsl(158, 36%, 37%);
     --grenn-700: hsl(158, 42% ,18%);
 
     --black: hsl(212, 21%, 14%);
@@ -14,7 +14,7 @@
     --White: hsl(0, 0%, 100%);
 
     --ff-m: "Montserrat", sans-serif;
-    -ff-f: "Fraunces", serif;
+    --ff-f: "Fraunces", sans-serif;
 } 
 
 
@@ -26,6 +26,7 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
+    font-family: var(--ff-m);
 }
 
 .card {
